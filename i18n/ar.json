@@ -1,0 +1,14 @@
+{
+  "An nginx image serving web/, to edit.": "صورة nginx تخدم web/، لتعدّلها.",
+  "Build": "بناء",
+  "Down": "إيقاف (down)",
+  "Logs (follow)": "السجلات (متابعة)",
+  "Podman": "Podman",
+  "PODMAN": "PODMAN",
+  "Pods": "Pods",
+  "Restart": "إعادة التشغيل",
+  "Shell": "Shell",
+  "Status": "الحالة",
+  "Up": "Up",
+  "Write a Containerfile skeleton here": "اكتب هيكل Containerfile هنا"
+}
