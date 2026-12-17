@@ -1,5 +1,9 @@
 # @webship.co/workspace-podman
 
+<!-- links:start -->
+**Links:** [npm](https://www.npmjs.com/package/@webship.co/workspace-podman) · [GitHub](https://github.com/webship/workspace-podman) · [Issues](https://github.com/webship/workspace-podman/issues) · [Releases](https://github.com/webship/workspace-podman/releases) · [Docs](https://webship.co/docs/webship-workspace/1.0.x/plugins/podman) · [Webship Workspace](https://webship.co/docs/webship-workspace/1.0.x)
+<!-- links:end -->
+
 Podman for the [Webship Workspace](https://github.com/webship/workspace) dashboard: the **PODMAN**
 menu on every project folder that carries a compose file or a Containerfile, with the runtime's verbs as terminal sessions in
 the project, the up/down caption and the site link, and "Write a Containerfile skeleton here" when a new folder is made.
@@ -7,14 +11,16 @@ A runtime of [`@webship.co/workspace-container`](https://github.com/webship/work
 
 A project is a Podman project when it carries a compose file (`compose.yaml`, `docker-compose.yml` and variants: run through `podman compose`) or a `Containerfile`/`Dockerfile` (built and run as one container named after the folder). Podman is rootless and daemonless; the dashboard container needs the podman CLI and the host's socket or a remote connection to act on the host's containers.
 
-## Use it
+## Install
 
 ```bash
 cd ~/workspace
-bash core/scripts/plugins.sh --require github:webship/workspace-podman
+bash core/scripts/plugins.sh --require @webship.co/workspace-podman
 bash core/scripts/plugins.sh --activate podman --with-needs
 bash core/scripts/plugins.sh --install podman
 ```
+
+Or the same steps with the core's command line, from the workspace: `webship-workspace plugin require podman --with-needs`, then `plugin activate`, `plugin install` (and `plugin configure`) with the same name.
 
 ## The items it carries
 
